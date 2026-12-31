@@ -3,130 +3,121 @@
 <head>
 <meta charset="utf-8">
 <title>Rabbit Hole</title>
-<meta name="claude:search" content="A web discovery page in the spirit of StumbleUpon. Press one big button to open a random interesting website, then rate it thumbs up or down so later picks lean toward what you like. Choose interests, add your own sites and look back at favorites. Illustrated with a white rabbit in a meadow burrow. Includes thousands of pages saved from StumbleUpon in 2009 to 2012, tens of thousands of old GeoCities, Angelfire and Tripod homepages, hand-picked oddities, web comics and tens of thousands of personal sites. Also: random website button, stumble button, site roulette.">
+<meta name="claude:search" content="A web discovery page in the spirit of StumbleUpon. A toolbar holds one big Jump in button that opens a random website, a topic picker and thumbs up and down, so later picks lean toward what you like. White page with an orange button and a rabbit-in-a-browser logo. Holds over 100,000 sites: StumbleUpon pages from 2009 to 2012, old GeoCities homepages, personal sites and web toys. Also: random website button, site roulette.">
 <meta name="description" content="Press one button and land somewhere new on the internet: 100,000 odd, clever and forgotten websites, including thousands of pages from the original StumbleUpon.">
 <link rel="canonical" href="https://therabbitearsproject-stack.github.io/rabbit-hole/">
 <meta property="og:title" content="Rabbit Hole">
 <meta property="og:description" content="One button. Somewhere new on the internet.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Chango&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 480'%3E%3Crect width='480' height='480' fill='%232b1130'/%3E%3Crect x='36' y='56' width='408' height='368' rx='34' fill='%23ff8a3d'%3E%3C/rect%3E%3Cg fill='%232b1130'%3E%3Ccircle cx='76' cy='92' r='10'%3E%3C/circle%3E%3Ccircle cx='106' cy='92' r='10'%3E%3C/circle%3E%3Ccircle cx='136' cy='92' r='10'%3E%3C/circle%3E%3Crect x='166' y='80' width='246' height='24' rx='12'%3E%3C/rect%3E%3Crect x='36' y='124' width='408' height='6'%3E%3C/rect%3E%3C/g%3E%3Cg fill='none' stroke='%232b1130' stroke-width='3' opacity='0.4'%3E%3Cellipse cx='240' cy='372' rx='182' ry='36'%3E%3C/ellipse%3E%3Cellipse cx='240' cy='372' rx='168' ry='29'%3E%3C/ellipse%3E%3C/g%3E%3Cellipse cx='240' cy='372' rx='154' ry='23' fill='%232b1130'%3E%3C/ellipse%3E%3Cdefs%3E%3CclipPath id='w'%3E%3Cpath d='M36 130H444V372H394A154 23 0 0 1 86 372H36Z'%3E%3C/path%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23w)'%3E%3Cg transform='translate(62 110) scale(0.74)'%3E%3Cpath fill='%232b1130' d='M300 340 C288 390 300 430 330 500 L50 500 C52 410 84 340 134 296 C120 256 132 214 160 190 C128 168 96 134 92 100 C91 80 110 74 126 86 C162 112 188 142 203 174 C188 130 190 84 208 54 C218 38 236 40 242 58 C254 100 251 138 243 172 C290 178 322 210 342 252 C362 268 366 292 352 308 C338 324 320 334 300 340 Z'%3E%3C/path%3E%3Ccircle cx='240' cy='240' r='22' fill='%23ff8a3d'%3E%3C/circle%3E%3Ccircle cx='240' cy='240' r='8' fill='%232b1130'%3E%3C/circle%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#ffd3b8;--grass:#2f7a45;--soil:#4a2433;--deep:#2c121d;--paper:#fff6ec;--ink:#2c121d;--carrot:#ff6b1a}
+:root{--ink:#2b1130;--or:#ff6b1a;--line:#d9d5db;--soft:#f3f1f4;--mut:#6a5a6e}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;color-scheme:light;background:var(--soil);color:var(--paper);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Chango,Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0}
-h2{font-size:28px}
-button,input,select{font:inherit}
-button,a.btn{min-height:44px;cursor:pointer}
-:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.in{max-width:1000px;margin:auto;padding:44px 20px}
+html{scroll-padding-top:130px}
+body{margin:0;color-scheme:light;background:var(--soft);color:var(--ink);font:16px/1.5 Arimo,Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2{margin:0;line-height:1.15;letter-spacing:-.02em}
+h2{font-size:22px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:#a83a00}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.box{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.scene{position:relative;background:var(--sky);color:var(--ink);height:clamp(350px,44vw,430px);overflow:hidden}
-.scene svg{position:absolute;inset:0;width:100%;height:100%}
-.scene div{position:relative;text-align:center;padding:22px 16px 0}
-.scene h1{font-size:clamp(34px,6vw,52px)}
-.scene p{margin:6px auto 0;max-width:22em;font-size:16px;font-weight:700}
-#rab.hop{animation:hop 1s ease-in-out}
-@keyframes hop{0%{transform:none}18%{transform:translateY(-34px)}50%,65%{transform:translateY(190px)}100%{transform:none}}
-</style>
-<header class="scene">
-<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc09f"/><stop offset="1" stop-color="#ffe6cf"/></linearGradient>
-<clipPath id="c"><path d="M400 0H800V368A190 40 0 0 1 410 368H400Z"/></clipPath></defs>
-<path fill="url(#s)" d="M0 0h1200v430H0z"/>
-<circle cx="880" cy="170" r="62" fill="#fff3e2"/>
-<path fill="#e8a58a" d="M0 260Q160 170 330 235T640 215T930 225T1200 190V430H0Z"/>
-<path fill="#7fa866" d="M0 300Q220 215 430 285T820 270T1200 255V430H0Z"/>
-<path fill="#2f7a45" d="M0 350Q300 285 600 318T1200 325V430H0Z"/>
-<path fill="#256338" d="M0 392Q300 345 600 372T1200 372V430H0Z"/>
-<ellipse cx="600" cy="368" rx="212" ry="52" fill="#6b3a45"/>
-<ellipse cx="600" cy="368" rx="190" ry="40" fill="#2c121d"/>
-<g clip-path="url(#c)"><g id="rab">
-<path d="M556 268C520 210 522 142 545 136C574 130 588 200 588 262Z" fill="#fff"/>
-<path d="M561 256C540 212 538 164 549 160C564 160 574 212 576 256Z" fill="#ffb3a4"/>
-<path d="M614 262C612 200 634 134 660 144C682 154 676 216 644 270Z" fill="#fff"/>
-<path d="M624 256C626 210 642 162 655 168C666 176 656 220 640 258Z" fill="#ffb3a4"/>
-<path d="M532 420C520 340 540 252 600 252S680 340 668 420Z" fill="#fff"/>
-<path d="M600 252C660 252 680 340 668 420H632C654 350 640 280 600 252Z" fill="#ead9dc"/>
-<ellipse cx="575" cy="306" rx="8" ry="11" fill="#2c121d"/><ellipse cx="625" cy="306" rx="8" ry="11" fill="#2c121d"/>
-<circle cx="578" cy="302" r="3" fill="#fff"/><circle cx="628" cy="302" r="3" fill="#fff"/>
-<path d="M592 324h16l-8 9z" fill="#ff8d78"/><path d="M600 333v7M600 340q-9 8-16 1M600 340q9 8 16 1" stroke="#2c121d" stroke-width="3" fill="none" stroke-linecap="round"/>
-
-</g></g>
-<path d="M388 368A212 52 0 0 0 812 368L790 368A190 40 0 0 1 410 368Z" fill="#6b3a45"/>
-<path d="M0 422Q300 404 600 422T1200 420V430H0Z" fill="#4a2433"/>
-<g stroke="#4f9a57" stroke-width="6" stroke-linecap="round"><path d="M372 372l-10-28M380 370l4-34M392 372l14-24M822 374l-12-26M832 372l4-34M842 374l14-26M250 372l-6-24M258 372l8-24M960 368l-8-24M968 368l6-26"/></g>
-</svg>
-<div><h1>Rabbit Hole</h1><p>One button. Somewhere new.</p></div>
-</header>
-
-<style>
-.hole{background:linear-gradient(90deg,transparent,var(--deep) 14%,var(--deep) 86%,transparent);max-width:760px;margin:auto;padding:26px 20px 40px;text-align:center}
-#jump{display:flex;align-items:center;justify-content:center;max-width:440px;margin:auto;min-height:84px;border-radius:42px;background:var(--carrot);color:var(--deep);font:400 30px/1 Chango,Nunito,sans-serif;text-decoration:none;box-shadow:0 8px 0 #a83c05;transition:transform .1s,box-shadow .1s}
-#jump:active{transform:translateY(6px);box-shadow:0 2px 0 #a83c05}
+.bar{position:sticky;top:0;z-index:5;background:linear-gradient(#fff,#ece9ee);border-bottom:1px solid #bdb5c1;box-shadow:0 1px 4px #2b113026}
+.bar>div{max-width:1120px;margin:auto;padding:8px 16px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;margin-right:6px}
+.brand svg{width:44px;height:40px;flex:none}
+.brand h1{font-size:24px;white-space:nowrap}
+#rab.hop{animation:hop .7s ease-out}
+@keyframes hop{30%{transform:translateY(-9px) rotate(-5deg)}60%{transform:translateY(3px)}}
+#jump{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border-radius:6px;background:linear-gradient(#ff8b45,var(--or));border:1px solid #c94a00;color:var(--ink);font-size:19px;font-weight:700;text-decoration:none;white-space:nowrap}
+#jump:hover{background:var(--or)}#jump:active{transform:translateY(1px)}
 #jump:not([href]){opacity:.45;pointer-events:none}
-#src{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:560px;margin:28px auto 0}
-#src button{border:2px solid #b98a96;border-radius:24px;background:none;color:var(--paper);font-weight:800;font-size:15px;padding:6px 14px}
-#src button[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-#note{margin:16px 0 0;font-size:15px}
-.card{background:var(--paper);color:var(--ink);border-radius:22px;padding:22px;margin:26px auto 0;max-width:520px;text-align:left}
-.card h2{font-size:26px;overflow-wrap:anywhere}
-.card p{margin:8px 0 16px}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.row button{flex:1 1 140px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:14px;font-weight:800;padding:8px 12px;display:flex;gap:8px;align-items:center;justify-content:center}
-.row button svg{width:22px;height:22px;fill:currentColor}
-.row button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-.card .again{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px}
-.card a,.card .plain{color:var(--ink);font-weight:700;text-decoration:underline;background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center}
+#rate{display:flex}
+#rate button{min-width:52px;min-height:46px;border:1px solid #bdb5c1;background:#fff;display:grid;place-items:center}
+#rate button:first-child{border-radius:6px 0 0 6px}#rate button:last-child{border-radius:0 6px 6px 0;margin-left:-1px}
+#rate svg{width:24px;height:24px;fill:var(--mut)}#rate button:last-child svg{transform:rotate(180deg)}
+#rate button:disabled{cursor:default}#rate button:disabled svg{fill:#c9c2cc}
+#rate [data-r="1"][aria-pressed=true]{background:#1d7a45}#rate [data-r="-1"][aria-pressed=true]{background:#b3261e}
+#rate [aria-pressed=true] svg{fill:#fff}
+#topic{min-height:46px;border:1px solid #bdb5c1;border-radius:6px;background:#fff;padding:0 10px;font-size:16px;width:200px}
+.bar nav{margin-left:auto;display:flex;gap:16px}.bar nav a{color:var(--ink);font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.bar nav a:hover{text-decoration:underline}
+@media(max-width:860px){.bar nav{display:none}}
+@media(max-width:640px){.bar>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.brand{margin:0}.brand h1{font-size:21px}.brand svg{width:36px;height:34px}#topic{width:150px}#jump{grid-column:1;padding:0 12px}#rate{justify-self:end}#rate button{width:75px}}
 </style>
-<main>
-<section class="hole">
-<a id="jump" target="_blank" rel="noopener noreferrer">Jump in</a>
-<div id="src" role="group" aria-label="Where to jump"><button data-s="all">Everything</button><button data-s="old">StumbleUpon originals</button><button data-s="web">Old web</button><button data-s="find">Hand-picked</button><button data-s="blog">Personal sites</button><button data-s="new">Nick's picks</button><button data-s="mine" hidden>Your adds</button></div>
-<p id="note" role="status">Your next stop is picked and hidden.</p>
-<div id="card" class="card" aria-live="polite"><h2>Where will you land?</h2><p style="margin-bottom:0">Each jump opens a site in a new tab. Come back here to rate it, and the rabbit learns what you like.</p></div>
-</section>
+<header class="bar"><div>
+<div class="brand"><svg id="rab" viewBox="28 48 424 384" aria-hidden="true"><rect x="36" y="56" width="408" height="368" rx="34" fill="#ff6b1a"></rect><g fill="#2b1130"><circle cx="76" cy="92" r="10"></circle><circle cx="106" cy="92" r="10"></circle><circle cx="136" cy="92" r="10"></circle><rect x="166" y="80" width="246" height="24" rx="12"></rect><rect x="36" y="124" width="408" height="6"></rect></g><g fill="none" stroke="#2b1130" stroke-width="3" opacity="0.4"><ellipse cx="240" cy="372" rx="182" ry="36"></ellipse><ellipse cx="240" cy="372" rx="168" ry="29"></ellipse></g><ellipse cx="240" cy="372" rx="154" ry="23" fill="#2b1130"></ellipse><defs><clipPath id="w"><path d="M36 130H444V372H394A154 23 0 0 1 86 372H36Z"></path></clipPath></defs><g clip-path="url(#w)"><g transform="translate(62 110) scale(0.74)"><path fill="#2b1130" d="M300 340 C288 390 300 430 330 500 L50 500 C52 410 84 340 134 296 C120 256 132 214 160 190 C128 168 96 134 92 100 C91 80 110 74 126 86 C162 112 188 142 203 174 C188 130 190 84 208 54 C218 38 236 40 242 58 C254 100 251 138 243 172 C290 178 322 210 342 252 C362 268 366 292 352 308 C338 324 320 334 300 340 Z"></path><circle cx="240" cy="240" r="22" fill="#ff6b1a"></circle><circle cx="240" cy="240" r="8" fill="#2b1130"></circle></g></g></svg><h1>rabbit hole</h1></div>
+<select id="topic" aria-label="Topic to jump into"></select>
+<a id="jump" target="_blank" rel="noopener noreferrer">Jump in!</a>
+<div id="rate" role="group" aria-label="Rate the last site"><button data-r="1" aria-label="I like it" title="I like it" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21V10l5-8c2 0 3 1.500 2.500 3.500L14.500 9H20c1.500 0 2.300 1.200 2 2.500l-2 8c-.3 1-1 1.500-2 1.500z"/></svg></button><button data-r="-1" aria-label="Not for me" title="Not for me" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21V10l5-8c2 0 3 1.500 2.500 3.500L14.500 9H20c1.500 0 2.300 1.200 2 2.500l-2 8c-.3 1-1 1.500-2 1.500z"/></svg></button></div>
+<nav><a href="#burrow">Your likes</a><a href="#add">Add a site</a></nav>
+</div></header>
 
 <style>
-.ints{background:var(--grass)}
-.ints .top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}
-.link{background:none;border:0;color:inherit;font-weight:800;text-decoration:underline}
-#cats{display:flex;flex-wrap:wrap;gap:10px}
-#cats button{border:2px solid var(--paper);border-radius:24px;background:none;color:var(--paper);font-weight:800;padding:6px 16px}
-#cats button[aria-pressed=true]{background:var(--paper);color:#17452a}
+.page{max-width:1120px;margin:auto;padding:20px 16px;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px;align-items:start}
+.page>div{display:grid;gap:20px}
+#card h2{font-size:30px;overflow-wrap:anywhere}#card p{margin:8px 0 0;max-width:62ch}
+.again{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px}
+.again a,.plain,.link{background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center;color:#a83a00;font-weight:700;text-decoration:underline}
+#note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+.head{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;justify-content:space-between}
+#tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:10px}
+#tiles a{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;overflow:hidden;color:var(--ink);text-decoration:none;background:#fff}
+#tiles a:hover{border-color:var(--or);box-shadow:0 0 0 1px var(--or)}
+#tiles i{height:84px;display:grid;place-items:center;font:700 40px/1 Arimo,Arial,sans-serif;color:var(--ink)}
+#tiles b{padding:10px 12px 0;line-height:1.25;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#tiles span{padding:2px 12px 12px;font-size:14px;color:var(--mut)}
+@media(max-width:860px){.page{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#tiles{grid-template-columns:repeat(2,minmax(0,1fr))}#tiles i{height:64px;font-size:32px}.box{padding:16px}}
 </style>
-<section class="ints"><div class="in"><div class="top"><h2>What are you into?</h2><button class="link" id="all">Select all</button></div><div id="cats"></div><button class="link" id="mat" aria-pressed="false" style="margin-top:16px"></button></div></section>
+<main class="page">
+<div>
+<section class="box"><div id="card" aria-live="polite"><h2>Press Jump in! and see where you land</h2><p>Each jump opens a site picked for you in a new tab. Come back and give it a thumb, and your next picks lean toward what you like.</p></div><p id="note" role="status">Your next stop is picked and hidden.</p></section>
+<section class="box"><div class="head"><h2>Or pick one yourself</h2><button class="link" id="more">Show me others</button></div><div id="tiles"></div></section>
 
 <style>
-.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-input,select{min-height:48px;font-size:16px;border:2px solid #b98a96;border-radius:12px;background:var(--paper);color:var(--ink);padding:8px 12px;width:100%}
-.bar input{flex:2 1 220px}.bar select{flex:1 1 160px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+input,.tools select,#new-topic{min-height:46px;font-size:16px;border:1px solid #a99fae;border-radius:6px;background:#fff;padding:8px 12px;width:100%}
+.tools input{flex:2 1 200px}.tools select{flex:1 1 150px}
 #list{list-style:none;margin:0;padding:0}
-#list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid #7a4a5a}
-#list a{color:#ffd3b8;font-weight:800;font-size:18px;overflow-wrap:anywhere}
-#list span{display:block;font-size:15px}
-#list button{background:none;border:2px solid #b98a96;color:var(--paper);border-radius:12px;padding:4px 14px;font-weight:700}
+#list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+#list a{font-weight:700;overflow-wrap:anywhere}#list span{display:block;font-size:14px;color:var(--mut)}
+#list button{min-height:44px;background:#fff;border:1px solid #a99fae;border-radius:6px;padding:4px 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-top:14px;align-items:end}
+label{font-weight:700;display:grid;gap:4px}
+form button{border:0;border-radius:6px;background:var(--ink);color:#fff;font-weight:700;min-height:46px;padding:8px 20px}
+#addmsg{margin:10px 0 0}
 </style>
-<section><div class="in"><h2>Your burrow</h2>
-<div class="bar"><input id="find-site" type="search" placeholder="Search sites" aria-label="Search sites"><select id="show-list" aria-label="Which sites to show"><option value="liked">Liked</option><option value="seen">Visited</option><option value="added">Added by you</option><option value="hidden">Hidden</option><option value="all">Every site</option></select></div>
-<ul id="list"></ul></div></section>
+<section class="box" id="burrow"><h2>Your likes and history</h2>
+<div class="tools"><input id="find-site" type="search" placeholder="Search sites" aria-label="Search sites"><select id="show-list" aria-label="Which sites to show"><option value="liked">Liked</option><option value="seen">Visited</option><option value="added">Added by you</option><option value="hidden">Hidden</option><option value="all">Every site</option></select></div>
+<ul id="list"></ul></section>
+<section class="box" id="add"><h2>Add a site</h2>
+<form id="addform"><label>Web address<input id="new-url" inputmode="url" autocapitalize="none" placeholder="example.com" required></label><label>Name<input id="new-title" required maxlength="80"></label><label>Interest<select id="new-topic"></select></label><button>Add site</button></form>
+<p id="addmsg" role="status"></p></section>
+</div>
 
 <style>
-.add{background:var(--sky);color:var(--ink)}
-.add :focus-visible{outline-color:var(--ink)}
-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:18px;align-items:end}
-label{font-weight:800;display:grid;gap:4px}
-form button{border:0;border-radius:14px;background:var(--ink);color:var(--paper);font-weight:800;min-height:48px;padding:8px 20px}
-footer a{color:#ffd3b8}
-footer{max-width:760px;margin:auto;padding:26px 20px 40px;text-align:center;font-size:15px}
+#src{display:grid;margin-top:10px}
+#src button,#cats button{text-align:left;min-height:44px;border:0;background:none;border-radius:4px;padding:6px 10px;display:flex;align-items:center;gap:10px}
+#src button:hover,#cats button:hover{background:var(--soft)}
+#src button[hidden]{display:none}
+#src button[aria-pressed=true]{background:var(--ink);color:#fff;font-weight:700}
+#cats{display:grid;margin-top:6px}
+#cats button::before{content:"";width:18px;height:18px;flex:none;border:2px solid var(--mut);border-radius:3px}
+#cats button[aria-pressed=true]::before{background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2 7l3.500 3.500L12 3.500' fill='none' stroke='%232b1130' stroke-width='2.500'/%3E%3C/svg%3E");border-color:var(--ink)}
+@media(max-width:860px){#src,#cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{max-width:1120px;margin:auto;padding:4px 16px 36px;font-size:14px;color:var(--mut)}footer p{margin:8px 0;max-width:90ch}
 </style>
-<section class="add"><div class="in"><h2>Add a site to the hole</h2>
-<form id="addform"><label>Web address<input id="new-url" inputmode="url" autocapitalize="none" placeholder="example.com" required></label><label>Name<input id="new-title" required maxlength="80"></label><label>Interest<select id="new-topic"></select></label><button>Add site</button></form>
-<p id="addmsg" role="status"></p></div></section>
+<div>
+<section class="box"><h2>Where from</h2><div id="src" role="group" aria-label="Where to jump"><button data-s="all">Everything</button><button data-s="old">StumbleUpon originals</button><button data-s="web">Old web</button><button data-s="find">Hand-picked</button><button data-s="blog">Personal sites</button><button data-s="new">Nick's picks</button><button data-s="mine" hidden>Your adds</button></div></section>
+<section class="box"><div class="head"><h2>Your interests</h2><button class="link" id="all">Select all</button></div><div id="cats"></div><button class="link" id="mat" aria-pressed="false"></button></section>
+</div>
 </main>
 <footer><p>Every jump leads to a site someone else runs. We don't control or check them, so look before you click, and don't hand this to kids unsupervised.</p><p id="foot"></p><p>StumbleUpon originals recovered from the Wayback Machine by <a href="https://github.com/JakeSteam/StumbleUpon-extract" target="_blank" rel="noopener noreferrer">Jake Lee</a>. Personal sites, comics and small channels from <a href="https://github.com/kagisearch/smallweb" target="_blank" rel="noopener noreferrer">Kagi Small Web</a>, <a href="https://github.com/MarginaliaSearch/PublicData" target="_blank" rel="noopener noreferrer">Marginalia</a> and <a href="https://github.com/outcoldman/hackernews-personal-blogs" target="_blank" rel="noopener noreferrer">Hacker News personal blogs</a>. Old web homepages from the DMOZ Open Directory Project (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>), via <a href="https://github.com/gr33ndata/dmoz-urlclassifier" target="_blank" rel="noopener noreferrer">gr33ndata</a>, opened through the Wayback Machine. Hand-picked sites from lists by <a href="https://github.com/thirstyeggplant/awesome-websites-to-explore" target="_blank" rel="noopener noreferrer">thirstyeggplant</a>, <a href="https://github.com/scriptex/awesome-useless-websites" target="_blank" rel="noopener noreferrer">scriptex</a>, <a href="https://github.com/mattiasgeniar/awesome-websites" target="_blank" rel="noopener noreferrer">mattiasgeniar</a>, <a href="https://github.com/monapdx/Awesome-Weird-Web" target="_blank" rel="noopener noreferrer">monapdx</a>, <a href="https://github.com/radiovisual/awesome-interactive" target="_blank" rel="noopener noreferrer">radiovisual</a>, <a href="https://github.com/blob42/awesome-explorables" target="_blank" rel="noopener noreferrer">blob42</a>, <a href="https://github.com/terkelg/awesome-creative-coding" target="_blank" rel="noopener noreferrer">terkelg</a>, <a href="https://github.com/leereilly/games" target="_blank" rel="noopener noreferrer">leereilly</a>, <a href="https://github.com/instax-dutta/awesome-browser-games" target="_blank" rel="noopener noreferrer">instax-dutta</a>, <a href="https://github.com/flisk-sh/awesome-browser-games" target="_blank" rel="noopener noreferrer">flisk-sh</a> and <a href="https://github.com/AndrewRober/awesome-games" target="_blank" rel="noopener noreferrer">AndrewRober</a>. Not affiliated with StumbleUpon.</p><p>Made by Nick Rowe.</p></footer>
 
@@ -238,14 +229,14 @@ const idOf=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'').toLowerCase
 const BASE=RAW.split('\n').map(l=>{const[t,u,c,d]=l.split('|');return{id:idOf(u),t,u:'https://'+u,c:+c,d}});
 const load=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 // S: per-site record {seen,r:1|-1|0,dead,site?,gone?,m}
-let S=load('rh-state',{}),on=new Set(load('rh-cats',C.map((_,i)=>i))),cur=null,next=null,col=null,chain=Promise.resolve();
+let S=load('rh-state',{}),on=new Set(load('rh-cats',C.map((_,i)=>i))),cur=null,next=null,focus=-1,col=null,chain=Promise.resolve();
 const sites=()=>ALL||(ALL=[...BASE,...O,...F,...W90,...B,...Object.entries(S).filter(([,v])=>v.site&&!v.gone&&/^https:\/\//.test(v.site.u)).map(([id,v])=>({id,...v.site,mine:1,k:'mine'}))]);
 const rec=id=>S[id]||{};
 const had=load('rh-n',load('rh-v2',0)?17:11);for(let i=had;i<C.length;i++)on.add(i);keep('rh-cats',[...on]);keep('rh-n',C.length);
 src=load('rh-src','all');if(src==='both')src='all';mature=load('rh-mature',false);
 const push=id=>{if(col){const v=S[id];chain=chain.then(()=>col.doc(id).set(v)).catch(()=>{$('foot').textContent='That change was kept on this device but could not sync.'})}};
 const save=(id,p)=>{if(p.site||p.gone)ALL=null;S[id]={...rec(id),...p,m:Date.now()};keep('rh-state',S);push(id)};
-const pool=()=>sites().filter(s=>(src==='all'||src===(s.k||'new'))&&(on.has(s.c)||src==='blog'||src==='web')&&(mature||!s.m)&&!(rec(s.id).r<0)&&!rec(s.id).dead);
+const pool=()=>sites().filter(s=>(src==='all'||src===(s.k||'new'))&&(focus>=0?s.c===focus:on.has(s.c)||src==='blog'||src==='web')&&(mature||!s.m)&&!(rec(s.id).r<0)&&!rec(s.id).dead);
 function pick(){
   let p=pool().filter(s=>s.id!==cur);const fresh=p.filter(s=>!rec(s.id).seen);if(fresh.length)p=fresh;
   // choose the source first, so the biggest list does not drown the others
@@ -256,10 +247,14 @@ function pick(){
   if(next)$('jump').href=next.u;else $('jump').removeAttribute('href');
   $('note').textContent=!next?'Nothing left to pick from. Turn on another interest below.':fresh.length?`Your next stop is picked and hidden. ${fresh.length.toLocaleString()} still unexplored.`:'You have seen everything here, so these are repeat visits.';
 }
-const up='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21V10l5-8c2 0 3 1.500 2.500 3.500L14.500 9H20c1.500 0 2.300 1.200 2 2.500l-2 8c-.3 1-1 1.500-2 1.500z"/></svg>',down=up.replace('<svg','<svg style="transform:rotate(180deg)"');
+function rate(){for(const b of $('rate').children){b.disabled=!cur;b.setAttribute('aria-pressed',!!cur&&rec(cur).r===+b.dataset.r)}}
+function tiles(){const p=pool().filter(s=>!rec(s.id).seen&&s.id!==(next||{}).id),g={};for(const s of p)(g[s.k||'new']??=[]).push(s);const ks=Object.keys(g),o=[];
+  for(let i=0;i<60&&o.length<Math.min(6,p.length);i++){const a=g[ks[i%ks.length]],s=a[Math.random()*a.length|0];if(!o.includes(s))o.push(s)}
+  $('tiles').innerHTML=o.map(s=>`<a href="${esc(s.u)}" data-id="${esc(s.id)}" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" style="background:hsl(${s.c*47%360} 70% 80%)">${esc((s.t.match(/[\p{L}\p{N}]/u)||['?'])[0].toUpperCase())}</i><b>${esc(s.t)}</b><span>${esc(C[s.c])}</span></a>`).join('')||'<p>Nothing left here. Turn on another interest.</p>'}
+const land=id=>setTimeout(()=>{cur=id;save(id,{seen:Date.now()});draw()},0); // after the link has opened
 function card(){
   const s=sites().find(x=>x.id===cur);if(!s)return;const r=rec(cur);
-  $('card').innerHTML=`<h2>${esc(s.t)}</h2><p>${esc(s.d||'Added by you')}. ${esc(C[s.c])}.${(s.k==='old'&&!s.yt)||s.k==='web'?' Opens the saved copy from back then, which can take a moment.':''}</p><div class="row"><button data-r="1" aria-pressed="${r.r===1}">${up}More like this</button><button data-r="-1" aria-pressed="${r.r===-1}">${down}Not for me</button></div><div class="again"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">Open it again</a>${s.live&&!s.yt?`<a href="${esc(s.live)}" target="_blank" rel="noopener noreferrer">Try the live page</a>`:''}<button class="plain" data-dead="1">${r.dead?'Undo broken link':'Link is broken'}</button></div>`;
+  $('card').innerHTML=`<h2>${esc(s.t)}</h2><p>${esc(s.d||'Added by you')}. ${esc(C[s.c])}.${(s.k==='old'&&!s.yt)||s.k==='web'?' Opens the saved copy from back then, which can take a moment.':''}</p><div class="again"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">Open it again</a>${s.live&&!s.yt?`<a href="${esc(s.live)}" target="_blank" rel="noopener noreferrer">Try the live page</a>`:''}<button class="plain" data-dead="1">${r.dead?'Undo broken link':'Link is broken'}</button></div>`;
 }
 function list(){
   const m=$('show-list').value,q=$('find-site').value.trim().toLowerCase();
@@ -268,13 +263,18 @@ function list(){
   $('list').innerHTML=L.slice(0,60).map(s=>{const a=act(s);return`<li><div><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.t)}</a><span>${esc(s.d||C[s.c])}</span></div>${a?`<button data-a="${a[0]}" data-id="${esc(s.id)}" aria-label="${a[1]} ${esc(s.t)}">${a[1]}</button>`:''}</li>`}).join('')+(L.length>60?`<li><span>Showing 60 of ${L.length.toLocaleString()}. Search to narrow it down.</span></li>`:'')||`<li><span>${q?'No sites match that search.':{liked:'Sites you thumb up will gather here.',seen:'Nowhere yet. Press Jump in.',added:'Add your first site below.',hidden:'Nothing hidden.'}[m]}</span></li>`;
 }
 function cats(){$('cats').innerHTML=C.map((c,i)=>`<button data-c="${i}" aria-pressed="${on.has(i)}">${c}</button>`).join('')}
-const draw=()=>{const M=$('src').querySelector('[data-s=mine]');M.hidden=!sites().some(s=>s.mine);if(M.hidden&&src==='mine'){src='all';keep('rh-src',src);srcs()}pick();card();list()};
+const draw=()=>{const M=$('src').querySelector('[data-s=mine]');M.hidden=!sites().some(s=>s.mine);if(M.hidden&&src==='mine'){src='all';keep('rh-src',src);srcs()}pick();card();rate();list()};
 $('jump').addEventListener('click',()=>{const s=next;if(!s)return;const g=$('rab');g.classList.remove('hop');void g.getBoundingClientRect();g.classList.add('hop');
-  setTimeout(()=>{cur=s.id;save(cur,{seen:Date.now()});draw()},0)}); // after the link has opened
+  land(s.id)});
+$('tiles').addEventListener('click',e=>{const a=e.target.closest('a');if(a)land(a.dataset.id)});
+$('more').addEventListener('click',tiles);
+$('rate').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!cur)return;save(cur,{r:rec(cur).r===+b.dataset.r?0:+b.dataset.r});draw()});
+$('topic').innerHTML='<option value="-1">All my interests</option>'+C.map((c,i)=>`<option value="${i}">${c}</option>`).join('');
+$('topic').addEventListener('change',e=>{focus=+e.target.value;pick();tiles()});
 $('card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!cur)return;const r=rec(cur);
-  save(cur,b.dataset.dead?{dead:!r.dead}:{r:r.r===+b.dataset.r?0:+b.dataset.r});draw()});
-$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.c;on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));keep('rh-cats',[...on]);pick()});
-$('all').addEventListener('click',()=>{on=new Set(C.map((_,i)=>i));keep('rh-cats',[...on]);cats();pick()});
+  if(b.dataset.dead){save(cur,{dead:!r.dead});draw()}});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.c;on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));keep('rh-cats',[...on]);pick();tiles()});
+$('all').addEventListener('click',()=>{on=new Set(C.map((_,i)=>i));keep('rh-cats',[...on]);cats();pick();tiles()});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;save(b.dataset.id,a==='unlike'?{r:0}:a==='restore'?{r:0,dead:false}:{gone:true});draw()});
 $('find-site').addEventListener('input',list);$('show-list').addEventListener('change',list);
 $('new-topic').innerHTML=C.map((c,i)=>`<option value="${i}">${c}</option>`).join('');
@@ -283,10 +283,10 @@ $('addform').addEventListener('submit',e=>{e.preventDefault();let u;const v=$('n
   const id=idOf(u.href),t=$('new-title').value.trim();
   if(sites().some(s=>s.id===id)){$('addmsg').textContent='That site is already in the hole.';return}
   save(id,{site:{t,u:u.href,c:+$('new-topic').value},gone:false,r:0,dead:false});e.target.reset();$('addmsg').textContent=t+' is in the mix.';draw()});
-$('src').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;keep('rh-src',src);srcs();pick()});
+$('src').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;keep('rh-src',src);srcs();pick();tiles()});
 function srcs(){for(const b of $('src').children)b.setAttribute('aria-pressed',b.dataset.s===src)}
-srcs();cats();draw();
-$('mat').addEventListener('click',()=>{mature=!mature;keep('rh-mature',mature);mat();pick();list()});
+srcs();cats();draw();tiles();
+$('mat').addEventListener('click',()=>{mature=!mature;keep('rh-mature',mature);mat();pick();tiles();list()});
 function mat(){$('mat').textContent=mature?'Mature pages are on. Turn off':'Mature pages are off. Turn on';$('mat').setAttribute('aria-pressed',mature)}
 mat();
 const mo=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -302,7 +302,7 @@ get('originals.json',t=>O=JSON.parse(t).map(([id,u,t,v,d,c,m])=>{const yt=/^http
     n=n.replace(/\.\w{3,4}$/,'').replace(/^~/,'').replace(/[_-]+/g,' ')||u;
     return{id:'o-'+idOf(u),t:n,u:'https://web.archive.org/web/20070601/http://'+u,d:`${h?`A ${h[1]==='Angelfire'?'n':''}${h[1]} homepage`.replace('A n','An '):'An old homepage'} filed under ${D[l[0]]} in the DMOZ web directory`,c:22,k:'web'}})}))
 // blogs.txt: one address per line, ! marks sites without https
-.then(()=>get('blogs.txt',t=>B=t.split('\n').map(l=>{const n=l.replace('!','');return{id:'b-'+idOf(n),t:n.replace(/^www\./,''),u:(l[0]==='!'?'http://':'https://')+n,d:'One person\'s corner of the web',c:17,k:'blog'}})));
+.then(()=>get('blogs.txt',t=>B=t.split('\n').map(l=>{const n=l.replace('!','');return{id:'b-'+idOf(n),t:n.replace(/^www\./,''),u:(l[0]==='!'?'http://':'https://')+n,d:'One person\'s corner of the web',c:17,k:'blog'}}))).then(tiles);
 $('foot').textContent='Ratings are saved in this browser.';
 (async()=>{try{
   const[db,user]=await Promise.all([window.claude?.use('db'),window.claude?.use('user')]);if(!db||!user)return;

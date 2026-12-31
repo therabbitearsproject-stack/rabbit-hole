@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480"><rect width="480" height="480" fill="#2b1130"/>
+<rect x="36" y="56" width="408" height="368" rx="34" fill="#ff8a3d"></rect>
+<g fill="#2b1130"><circle cx="76" cy="92" r="10"></circle><circle cx="106" cy="92" r="10"></circle><circle cx="136" cy="92" r="10"></circle><rect x="166" y="80" width="246" height="24" rx="12"></rect><rect x="36" y="124" width="408" height="6"></rect></g>
+<g fill="none" stroke="#2b1130" stroke-width="3" opacity="0.4"><ellipse cx="240" cy="372" rx="182" ry="36"></ellipse><ellipse cx="240" cy="372" rx="168" ry="29"></ellipse></g>
+<ellipse cx="240" cy="372" rx="154" ry="23" fill="#2b1130"></ellipse>
+<defs><clipPath id="w"><path d="M36 130H444V372H394A154 23 0 0 1 86 372H36Z"></path></clipPath></defs>
+<g clip-path="url(#w)"><g transform="translate(62 110) scale(0.74)"><path fill="#2b1130" d="M300 340 C288 390 300 430 330 500 L50 500 C52 410 84 340 134 296 C120 256 132 214 160 190 C128 168 96 134 92 100 C91 80 110 74 126 86 C162 112 188 142 203 174 C188 130 190 84 208 54 C218 38 236 40 242 58 C254 100 251 138 243 172 C290 178 322 210 342 252 C362 268 366 292 352 308 C338 324 320 334 300 340 Z"></path><circle cx="240" cy="240" r="22" fill="#ff8a3d"></circle><circle cx="240" cy="240" r="8" fill="#2b1130"></circle></g></g>
+</svg>

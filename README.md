@@ -13,6 +13,7 @@ Press **Jump in** and a random website opens in a new tab. Come back, give it a 
 | `finds.json` | Browser games, web toys, web comics, small YouTube channels and other hand-picked sites |
 | `oldweb.txt` | 46,497 old homepages on GeoCities, Angelfire, Tripod and similar. Each opens as a Wayback Machine copy. The leading digit is its DMOZ section |
 | `blogs.txt` | 49,510 personal sites. A leading `!` marks one without https |
+| `logos/` | Logo options. The site uses option 3 for now |
 
 There is no build step and no server. Ratings, interests and added sites stay in the visitor's browser.
 
