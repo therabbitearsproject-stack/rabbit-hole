@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Rabbit Hole</title>
-<meta name="claude:search" content="A web discovery page in the spirit of StumbleUpon. Press one big button to open a random interesting website, then rate it thumbs up or down so later picks lean toward what you like. Choose interests, add your own sites and look back at favorites. Illustrated with a white rabbit in a meadow burrow. Includes thousands of pages saved from StumbleUpon in 2009 to 2012, hand-picked oddities, web comics and tens of thousands of personal sites. Also: random website button, stumble button, site roulette.">
-<meta name="description" content="Press one button and land somewhere new on the internet: 50,000 odd, clever and forgotten websites, including thousands of pages from the original StumbleUpon.">
+<meta name="claude:search" content="A web discovery page in the spirit of StumbleUpon. Press one big button to open a random interesting website, then rate it thumbs up or down so later picks lean toward what you like. Choose interests, add your own sites and look back at favorites. Illustrated with a white rabbit in a meadow burrow. Includes thousands of pages saved from StumbleUpon in 2009 to 2012, tens of thousands of old GeoCities, Angelfire and Tripod homepages, hand-picked oddities, web comics and tens of thousands of personal sites. Also: random website button, stumble button, site roulette.">
+<meta name="description" content="Press one button and land somewhere new on the internet: 100,000 odd, clever and forgotten websites, including thousands of pages from the original StumbleUpon.">
 <link rel="canonical" href="https://therabbitearsproject-stack.github.io/rabbit-hole/">
 <meta property="og:title" content="Rabbit Hole">
 <meta property="og:description" content="One button. Somewhere new on the internet.">
@@ -86,7 +86,7 @@ button,a.btn{min-height:44px;cursor:pointer}
 <main>
 <section class="hole">
 <a id="jump" target="_blank" rel="noopener noreferrer">Jump in</a>
-<div id="src" role="group" aria-label="Where to jump"><button data-s="all">Everything</button><button data-s="old">StumbleUpon originals</button><button data-s="find">Hand-picked</button><button data-s="blog">Personal sites</button><button data-s="new">Nick's picks</button><button data-s="mine" hidden>Your adds</button></div>
+<div id="src" role="group" aria-label="Where to jump"><button data-s="all">Everything</button><button data-s="old">StumbleUpon originals</button><button data-s="web">Old web</button><button data-s="find">Hand-picked</button><button data-s="blog">Personal sites</button><button data-s="new">Nick's picks</button><button data-s="mine" hidden>Your adds</button></div>
 <p id="note" role="status">Your next stop is picked and hidden.</p>
 <div id="card" class="card" aria-live="polite"><h2>Where will you land?</h2><p style="margin-bottom:0">Each jump opens a site in a new tab. Come back here to rate it, and the rabbit learns what you like.</p></div>
 </section>
@@ -128,11 +128,11 @@ footer{max-width:760px;margin:auto;padding:26px 20px 40px;text-align:center;font
 <form id="addform"><label>Web address<input id="new-url" inputmode="url" autocapitalize="none" placeholder="example.com" required></label><label>Name<input id="new-title" required maxlength="80"></label><label>Interest<select id="new-topic"></select></label><button>Add site</button></form>
 <p id="addmsg" role="status"></p></div></section>
 </main>
-<footer><p>Every jump leads to a site someone else runs. We don't control or check them, so look before you click, and don't hand this to kids unsupervised.</p><p id="foot"></p><p>StumbleUpon originals recovered from the Wayback Machine by <a href="https://github.com/JakeSteam/StumbleUpon-extract" target="_blank" rel="noopener noreferrer">Jake Lee</a>. Personal sites, comics and small channels from <a href="https://github.com/kagisearch/smallweb" target="_blank" rel="noopener noreferrer">Kagi Small Web</a>. Hand-picked sites from lists by <a href="https://github.com/thirstyeggplant/awesome-websites-to-explore" target="_blank" rel="noopener noreferrer">thirstyeggplant</a>, <a href="https://github.com/scriptex/awesome-useless-websites" target="_blank" rel="noopener noreferrer">scriptex</a>, <a href="https://github.com/mattiasgeniar/awesome-websites" target="_blank" rel="noopener noreferrer">mattiasgeniar</a>, <a href="https://github.com/monapdx/Awesome-Weird-Web" target="_blank" rel="noopener noreferrer">monapdx</a>, <a href="https://github.com/radiovisual/awesome-interactive" target="_blank" rel="noopener noreferrer">radiovisual</a>, <a href="https://github.com/blob42/awesome-explorables" target="_blank" rel="noopener noreferrer">blob42</a>, <a href="https://github.com/terkelg/awesome-creative-coding" target="_blank" rel="noopener noreferrer">terkelg</a>, <a href="https://github.com/leereilly/games" target="_blank" rel="noopener noreferrer">leereilly</a>, <a href="https://github.com/instax-dutta/awesome-browser-games" target="_blank" rel="noopener noreferrer">instax-dutta</a>, <a href="https://github.com/flisk-sh/awesome-browser-games" target="_blank" rel="noopener noreferrer">flisk-sh</a> and <a href="https://github.com/AndrewRober/awesome-games" target="_blank" rel="noopener noreferrer">AndrewRober</a>. Not affiliated with StumbleUpon.</p><p>Made by Nick Rowe.</p></footer>
+<footer><p>Every jump leads to a site someone else runs. We don't control or check them, so look before you click, and don't hand this to kids unsupervised.</p><p id="foot"></p><p>StumbleUpon originals recovered from the Wayback Machine by <a href="https://github.com/JakeSteam/StumbleUpon-extract" target="_blank" rel="noopener noreferrer">Jake Lee</a>. Personal sites, comics and small channels from <a href="https://github.com/kagisearch/smallweb" target="_blank" rel="noopener noreferrer">Kagi Small Web</a>, <a href="https://github.com/MarginaliaSearch/PublicData" target="_blank" rel="noopener noreferrer">Marginalia</a> and <a href="https://github.com/outcoldman/hackernews-personal-blogs" target="_blank" rel="noopener noreferrer">Hacker News personal blogs</a>. Old web homepages from the DMOZ Open Directory Project (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>), via <a href="https://github.com/gr33ndata/dmoz-urlclassifier" target="_blank" rel="noopener noreferrer">gr33ndata</a>, opened through the Wayback Machine. Hand-picked sites from lists by <a href="https://github.com/thirstyeggplant/awesome-websites-to-explore" target="_blank" rel="noopener noreferrer">thirstyeggplant</a>, <a href="https://github.com/scriptex/awesome-useless-websites" target="_blank" rel="noopener noreferrer">scriptex</a>, <a href="https://github.com/mattiasgeniar/awesome-websites" target="_blank" rel="noopener noreferrer">mattiasgeniar</a>, <a href="https://github.com/monapdx/Awesome-Weird-Web" target="_blank" rel="noopener noreferrer">monapdx</a>, <a href="https://github.com/radiovisual/awesome-interactive" target="_blank" rel="noopener noreferrer">radiovisual</a>, <a href="https://github.com/blob42/awesome-explorables" target="_blank" rel="noopener noreferrer">blob42</a>, <a href="https://github.com/terkelg/awesome-creative-coding" target="_blank" rel="noopener noreferrer">terkelg</a>, <a href="https://github.com/leereilly/games" target="_blank" rel="noopener noreferrer">leereilly</a>, <a href="https://github.com/instax-dutta/awesome-browser-games" target="_blank" rel="noopener noreferrer">instax-dutta</a>, <a href="https://github.com/flisk-sh/awesome-browser-games" target="_blank" rel="noopener noreferrer">flisk-sh</a> and <a href="https://github.com/AndrewRober/awesome-games" target="_blank" rel="noopener noreferrer">AndrewRober</a>. Not affiliated with StumbleUpon.</p><p>Made by Nick Rowe.</p></footer>
 
 <script>
 {
-const C=['Live Earth','Maps and places','Space and science','Data and facts','Books and archives','Art and design','Music and sound','Handy tools','Internet secrets','Learning','Everyday life','Funny stuff','Weird and wonderful','Videos and film','Games','Photography','Cats','Personal sites','News and politics','Business','Sports','Health'];
+const C=['Live Earth','Maps and places','Space and science','Data and facts','Books and archives','Art and design','Music and sound','Handy tools','Internet secrets','Learning','Everyday life','Funny stuff','Weird and wonderful','Videos and film','Games','Photography','Cats','Personal sites','News and politics','Business','Sports','Health','Old web'];
 // name|address|interest number|description
 const RAW=`Zoom Earth|zoom.earth|0|Live satellite imagery of the whole planet
 Flightradar24|www.flightradar24.com|0|Every plane in the sky right now
@@ -232,24 +232,24 @@ Coolors|coolors.co|5|Color palettes at a tap
 Fontjoy|fontjoy.com|5|Font pairs picked by AI
 Pixlr|pixlr.com|5|An online photo editor
 Elements of AI|www.elementsofai.com|9|A free introduction to AI`;
-let O=[],F=[],B=[],ALL=null,src='all',mature=false;
+let O=[],F=[],B=[],W90=[],ALL=null,src='all',mature=false;
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const idOf=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,100);
 const BASE=RAW.split('\n').map(l=>{const[t,u,c,d]=l.split('|');return{id:idOf(u),t,u:'https://'+u,c:+c,d}});
 const load=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 // S: per-site record {seen,r:1|-1|0,dead,site?,gone?,m}
 let S=load('rh-state',{}),on=new Set(load('rh-cats',C.map((_,i)=>i))),cur=null,next=null,col=null,chain=Promise.resolve();
-const sites=()=>ALL||(ALL=[...BASE,...O,...F,...B,...Object.entries(S).filter(([,v])=>v.site&&!v.gone&&/^https:\/\//.test(v.site.u)).map(([id,v])=>({id,...v.site,mine:1,k:'mine'}))]);
+const sites=()=>ALL||(ALL=[...BASE,...O,...F,...W90,...B,...Object.entries(S).filter(([,v])=>v.site&&!v.gone&&/^https:\/\//.test(v.site.u)).map(([id,v])=>({id,...v.site,mine:1,k:'mine'}))]);
 const rec=id=>S[id]||{};
 const had=load('rh-n',load('rh-v2',0)?17:11);for(let i=had;i<C.length;i++)on.add(i);keep('rh-cats',[...on]);keep('rh-n',C.length);
 src=load('rh-src','all');if(src==='both')src='all';mature=load('rh-mature',false);
 const push=id=>{if(col){const v=S[id];chain=chain.then(()=>col.doc(id).set(v)).catch(()=>{$('foot').textContent='That change was kept on this device but could not sync.'})}};
 const save=(id,p)=>{if(p.site||p.gone)ALL=null;S[id]={...rec(id),...p,m:Date.now()};keep('rh-state',S);push(id)};
-const pool=()=>sites().filter(s=>(src==='all'||src===(s.k||'new'))&&(on.has(s.c)||src==='blog')&&(mature||!s.m)&&!(rec(s.id).r<0)&&!rec(s.id).dead);
+const pool=()=>sites().filter(s=>(src==='all'||src===(s.k||'new'))&&(on.has(s.c)||src==='blog'||src==='web')&&(mature||!s.m)&&!(rec(s.id).r<0)&&!rec(s.id).dead);
 function pick(){
   let p=pool().filter(s=>s.id!==cur);const fresh=p.filter(s=>!rec(s.id).seen);if(fresh.length)p=fresh;
   // choose the source first, so the biggest list does not drown the others
-  if(src==='all'){const g={};for(const s of p)(g[s.k||'new']??=[]).push(s);const W={new:1,mine:1,old:3,find:3,blog:2},ks=Object.keys(g);let y=Math.random()*ks.reduce((a,k)=>a+W[k],0);const k=ks.find(k=>(y-=W[k])<=0);if(k)p=g[k]}
+  if(src==='all'){const g={};for(const s of p)(g[s.k||'new']??=[]).push(s);const W={new:1,mine:1,old:3,find:3,web:3,blog:2},ks=Object.keys(g);let y=Math.random()*ks.reduce((a,k)=>a+W[k],0);const k=ks.find(k=>(y-=W[k])<=0);if(k)p=g[k]}
   const w={};for(const s of sites()){const r=rec(s.id).r;if(r)w[s.c]=(w[s.c]||0)+r}
   const ws=p.map(s=>Math.min(4,Math.max(.25,1+.5*(w[s.c]||0))));
   let x=Math.random()*ws.reduce((a,b)=>a+b,0);next=p.find((_,i)=>(x-=ws[i])<=0)||p[0]||null;
@@ -259,7 +259,7 @@ function pick(){
 const up='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21V10l5-8c2 0 3 1.500 2.500 3.500L14.500 9H20c1.500 0 2.300 1.200 2 2.500l-2 8c-.3 1-1 1.500-2 1.500z"/></svg>',down=up.replace('<svg','<svg style="transform:rotate(180deg)"');
 function card(){
   const s=sites().find(x=>x.id===cur);if(!s)return;const r=rec(cur);
-  $('card').innerHTML=`<h2>${esc(s.t)}</h2><p>${esc(s.d||'Added by you')}. ${esc(C[s.c])}.${s.k==='old'&&!s.yt?' Opens the saved copy from back then, which can take a moment.':''}</p><div class="row"><button data-r="1" aria-pressed="${r.r===1}">${up}More like this</button><button data-r="-1" aria-pressed="${r.r===-1}">${down}Not for me</button></div><div class="again"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">Open it again</a>${s.live&&!s.yt?`<a href="${esc(s.live)}" target="_blank" rel="noopener noreferrer">Try the live page</a>`:''}<button class="plain" data-dead="1">${r.dead?'Undo broken link':'Link is broken'}</button></div>`;
+  $('card').innerHTML=`<h2>${esc(s.t)}</h2><p>${esc(s.d||'Added by you')}. ${esc(C[s.c])}.${(s.k==='old'&&!s.yt)||s.k==='web'?' Opens the saved copy from back then, which can take a moment.':''}</p><div class="row"><button data-r="1" aria-pressed="${r.r===1}">${up}More like this</button><button data-r="-1" aria-pressed="${r.r===-1}">${down}Not for me</button></div><div class="again"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">Open it again</a>${s.live&&!s.yt?`<a href="${esc(s.live)}" target="_blank" rel="noopener noreferrer">Try the live page</a>`:''}<button class="plain" data-dead="1">${r.dead?'Undo broken link':'Link is broken'}</button></div>`;
 }
 function list(){
   const m=$('show-list').value,q=$('find-site').value.trim().toLowerCase();
@@ -295,6 +295,12 @@ const get=(f,use)=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>
 get('originals.json',t=>O=JSON.parse(t).map(([id,u,t,v,d,c,m])=>{const yt=/^https:\/\/www\.youtube\.com\//.test(u);return{id:'su-'+id,t,c,m,k:'old',yt,live:u,u:yt?u:`https://web.archive.org/web/${d}/${u}`,d:`${v.toLocaleString()} StumbleUpon views by ${mo[d.slice(4,6)-1]} ${d.slice(0,4)}`}}))
 // finds.json: address, title, description, interest, mature
 .then(()=>get('finds.json',t=>{const h=new Set(BASE.map(s=>s.id));F=JSON.parse(t).map(([u,t,d,c,m])=>({id:'f-'+idOf(u),u,t,d:d||'Hand-picked by a stranger',c,m,k:'find'})).filter(s=>{const i=s.id.slice(2);return!h.has(i)&&h.add(i)})}))
+// oldweb.txt: a digit for the directory section, then the address without http://
+.then(()=>get('oldweb.txt',t=>{const D=['Arts','Games','Recreation','Science','Computers','Kids','Home','Reference','Society'],H=[[/geocities/,'GeoCities'],[/angelfire/,'Angelfire'],[/tripod/,'Tripod'],[/freewebs/,'Freewebs'],[/homestead/,'Homestead'],[/fortunecity/,'FortuneCity']];
+  W90=t.split('\n').map(l=>{const u=l.slice(1),p=u.replace(/\/(index|main|home|default)?\d*(\.\w+)?$/i,'').split('/'),h=H.find(x=>x[0].test(p[0]));
+    let n=p.length>1?p.slice(1).filter(x=>x).slice(-2).join(' / '):p[0].replace(/^www\./,'').split('.')[0];try{n=decodeURIComponent(n)}catch{}
+    n=n.replace(/\.\w{3,4}$/,'').replace(/^~/,'').replace(/[_-]+/g,' ')||u;
+    return{id:'o-'+idOf(u),t:n,u:'https://web.archive.org/web/20070601/http://'+u,d:`${h?`A ${h[1]==='Angelfire'?'n':''}${h[1]} homepage`.replace('A n','An '):'An old homepage'} filed under ${D[l[0]]} in the DMOZ web directory`,c:22,k:'web'}})}))
 // blogs.txt: one address per line, ! marks sites without https
 .then(()=>get('blogs.txt',t=>B=t.split('\n').map(l=>{const n=l.replace('!','');return{id:'b-'+idOf(n),t:n.replace(/^www\./,''),u:(l[0]==='!'?'http://':'https://')+n,d:'One person\'s corner of the web',c:17,k:'blog'}})));
 $('foot').textContent='Ratings are saved in this browser.';
