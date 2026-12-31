@@ -1,3 +1,5 @@
+<img src="logos/4-r-h-badge.svg" alt="Rabbit Hole R-H badge" width="140">
+
 # Rabbit Hole
 
 One button. Somewhere new on the internet.
@@ -13,7 +15,7 @@ Press **Jump in** and a random website opens in a new tab. Come back, give it a 
 | `finds.json` | Browser games, web toys, web comics, small YouTube channels and other hand-picked sites |
 | `oldweb.txt` | 46,497 old homepages on GeoCities, Angelfire, Tripod and similar. Each opens as a Wayback Machine copy. The leading digit is its DMOZ section |
 | `blogs.txt` | 49,510 personal sites. A leading `!` marks one without https |
-| `logos/` | Logo options. The site uses option 3 for now |
+| `logos/` | 3 is the main logo, 1 is the diving rabbit on the page, 4 is the family badge. 2 is a spare |
 
 There is no build step and no server. Ratings, interests and added sites stay in the visitor's browser.
 
